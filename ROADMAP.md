@@ -20,7 +20,7 @@ A proof is only as good as the program that checks it. The [soundness record](an
 **Done when** every known way to get a wrong "yes" is fixed, refused or clearly reported, each with a test. A change that breaks a proof can't be merged. A second checker, written separately, agrees with AnTT on its whole library.
 
 - [x] Build the compiler from source on Linux, with its last two builds identical ([record](rattle/bootstrap/records/2026-12-20-x86-64-linux.md))
-- [ ] Record the compiler's own tests and proof checks on Linux
+- [x] Record the compiler's own tests and proof checks on Linux ([record](rattle/bootstrap/records/2026-12-23-x86-64-linux.md): all 4,093 tests and all 307 proof checks passed)
 - [ ] Bring in the fixes for known faults that other Rattle projects have already made, with credit to their authors
 - [ ] Build the compiler and run its proofs in public, on each change that can affect them
 - [ ] Build from nothing on a schedule, and compare the result with other people's builds
