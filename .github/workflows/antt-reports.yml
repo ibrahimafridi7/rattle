@@ -53,6 +53,9 @@ jobs:
       - name: Check how the Mathlib checker counts processors
         working-directory: antt
         run: python3 mathlib/tools/test-check.py
+      - name: Check benchmark summary tables
+        working-directory: antt
+        run: python3 bench/cross/test-summarize.py
       - name: Compare two macOS builds sharing one cache
         if: runner.os == 'macOS'
         working-directory: antt
