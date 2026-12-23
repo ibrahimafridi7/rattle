@@ -50,6 +50,9 @@ jobs:
       - name: Check cache report controls
         working-directory: antt
         run: python3 tools/test-check-cache.py
+      - name: Check benchmark summary tables
+        working-directory: antt
+        run: python3 bench/cross/test-summarize.py
       - name: Compare two macOS builds sharing one cache
         if: runner.os == 'macOS'
         working-directory: antt
